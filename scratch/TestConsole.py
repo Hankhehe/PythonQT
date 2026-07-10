@@ -5,7 +5,7 @@ def RestartProbe() -> None:
     try:
         ssh = paramiko.SSHClient()
         ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-        ssh.connect(hostname= '192.168.21.171',username= 'root', password='1111')
+        ssh.connect(hostname= '192.168.10.171',username= 'root', password='1111')
         aa,bb,cc =  ssh.exec_command('top -b -o +%MEM | head -n 6')
         result = bb.readlines()
         print(''.join(bb.readlines()))
