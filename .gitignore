@@ -147,3 +147,7 @@ Thumbs.db
 *.njsproj
 *.sln
 *.swp
+
+# Antigravity tools
+antigravity_env_tools/
+Antigravitytools/
